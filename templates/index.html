@@ -9,10 +9,14 @@
         <h1><b>WEATHRLY</b></h1>
         <div class="container">
             <h2>Search</h2>
-            <form>
+            <form method="POST" action="/weather">
+                <label for="city">Enter city: </label>
                 <input type="text" name="city" placeholder="Enter city">
                 <button>SUBMIT</button>
             </form>
+            <div class="weather-info">
+                <ul></ul>
+            </div>
         </div>
     </body>
 </html>
