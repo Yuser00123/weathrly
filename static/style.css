@@ -28,10 +28,10 @@ body{
 
 @keyframes updown{
     from{
-        transform: translate(0, 0)
+        transform: translate(0, 0);
     }
     to{
-        transform: translate(0, -5px)
+        transform: translate(0, -5px);
     }
 }
 
