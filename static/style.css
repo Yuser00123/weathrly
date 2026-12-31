@@ -79,4 +79,33 @@ input{
     font-family: 'Changa One', system-ui;
     text-align: center;
     margin: 3px;
+    font-size: 28px;
+}
+
+.hide{
+    display: none;
+}
+
+.loading{
+    width: 90%;
+    height: auto;
+}
+
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 6px solid grey;
+    border-left: 0px transparent;
+    border-right: 0px transparent; 
+    border-radius: 99px;
+    animation: spin 4s ease infinite alternate;
+}
+
+@keyframes spin{
+    from{
+        transform: rotate(0);
+    }
+    to{
+        transform: rotate(360deg);
+    }
 }
