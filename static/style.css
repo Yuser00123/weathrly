@@ -25,7 +25,7 @@ body{
     align-items: center;
     border: 6px solid black;
     border-radius: 6px;
-    margin: 15px;
+    margin: 8px;
     animation: anim 1.5s linear forwards;
     background: whitesmoke;
 }
