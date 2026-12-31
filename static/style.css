@@ -87,8 +87,12 @@ input{
 }
 
 .loading{
-    width: 90%;
+    width: 100%;
     height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .spinner{
@@ -97,8 +101,8 @@ input{
     border: 6px solid grey;
     border-left: 0px transparent;
     border-right: 0px transparent; 
-    border-radius: 99px;
-    animation: spin 4s ease infinite alternate;
+    border-radius: 50px;
+    animation: spin 4s ease infinite forwards;
 }
 
 @keyframes spin{
