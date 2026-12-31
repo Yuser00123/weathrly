@@ -101,7 +101,7 @@ input{
     border: 6px solid grey;
     border-left: 0px transparent;
     border-right: 0px transparent; 
-    border-radius: 50px;
+    border-radius: 30px;
     animation: spin 4s ease infinite forwards;
 }
 
