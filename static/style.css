@@ -1,4 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
 body{
     margin: 0;
     padding: 10px;
+    font-family: 'Changa One', system-ui;
+    background-image: url('https://user-cdn.hackclub-assets.com/01a220f6-9851-7876-9473-631393d855cd/__c6jPIPOHJqbzUgKfOrnLmOaiybfJzdXsQ470WGBto.png');
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
