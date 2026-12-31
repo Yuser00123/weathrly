@@ -70,3 +70,13 @@ form{
     margin: 15px;
     gap: 6px;
 }
+
+input{
+    width: 75%;
+    height: 50px;
+    border: 3.5px solid black;
+    border-radius: 5px;
+    font-family: 'Changa One', system-ui;
+    text-align: center;
+    margin: 3px;
+}
