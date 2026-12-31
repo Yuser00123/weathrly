@@ -23,7 +23,7 @@ body{
     border: 6px solid black;
     border-radius: 5px;
     margin: 15px;
-    animation: updown 3s 3s ease-in-out infinite alternate, anim 3s linear forwards;
+    animation: updown 3s 3s ease-in-out infinite alternate, anim 1.5s linear forwards;
 }
 
 @keyframes updown{
