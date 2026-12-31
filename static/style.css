@@ -20,4 +20,28 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    border: 6px solid black;
+    border-radius: 5px;
+    margin: 15px;
+    animation: updown 3s 3s ease-in-out infinite alternate, anim 3s linear forwards;
+}
+
+@keyframes updown{
+    from{
+        transform: translate(0, 0)
+    }
+    to{
+        transform: translate(0, -5px)
+    }
+}
+
+@keyframes anim{
+    from{
+        transform: scale(0);
+        opacity: 0;
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
 }
