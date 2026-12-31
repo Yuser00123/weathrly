@@ -101,8 +101,8 @@ input{
     border: 6px solid grey;
     border-left: 0px transparent;
     border-right: 0px transparent; 
-    border-radius: 30px;
-    animation: spin 4s ease infinite forwards;
+    border-radius: 20px;
+    animation: spin 3.5s ease infinite forwards;
 }
 
 @keyframes spin{
