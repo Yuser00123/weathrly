@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Error</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <link rel="icon" href="{{ url_for('static', filename='error.png') }}" type="image/png">
+    </head>
+    <body>
+        <h1>ERROR</h1>
+        <div class="container">
+            <p>{{ text }}</p>
+        </div>
+        <div class="btn-container">
+            <button onclick="window.location.href=`{{ url_for('homepage') }}`">Go To Home</button>
+        </div>
+    </body>
+</html>

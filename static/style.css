@@ -101,7 +101,7 @@ input{
     border: 6px solid grey;
     border-left: 0px transparent;
     border-right: 0px transparent; 
-    border-radius: 20px;
+    border-radius: 25px;
     animation: spin 3.5s ease infinite forwards;
 }
 
@@ -112,4 +112,12 @@ input{
     to{
         transform: rotate(360deg);
     }
+}
+
+.btn-container{
+    width: 80%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
