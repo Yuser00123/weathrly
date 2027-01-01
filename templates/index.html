@@ -8,29 +8,38 @@
     <body>
         <h1><b>WEATHRLY</b></h1>
         <div class="container">
-            <form method="POST" action="/weather">
+            <form method="POST" action="/weather" id="form">
                 <label for="city">Enter city: </label>
                 <input type="text" name="city" placeholder="Enter city">
-                <button>SUBMIT</button>
+                <button type="submit">SUBMIT</button>
             </form>
-            <div class="{{ l_or_h }}">
+            <div class="">
                 Loading...
                 <div class="spinner"></div>
             </div>
-            <div class="weather-info">
+            <div class="weather-info" id="weather">
                 <ul>
-                    <li>Temperature:        </li>
-                    <li>Feels like:         </li>
-                    <li>Weather:            </li>
-                    <li>Humidity:           </li>
-                    <li>Pressure:           </li>
-                    <li>Wind speed:         </li>
+                    <li>Temperature:        {{ temp }}°C</li>
+                    <li>Feels like:         {{ feels_like }}°C</li>
+                    <li>Weather:            {{ desc }}</li>
+                    <li>Humidity:           {{ humidity }}</li>
+                    <li>Pressure:           {{ pressure }} hPa</li>
+                    <li>Wind speed:         {{ wind_speed }} km/hr</li>
                     <li>Chances of rain:    </li>
-                    <li>Visibility:         </li>
-                    <li>UV index:           </li>
+                    <li>Visibility:         {{ visibility }}</li>
+                    <li>UV index:           {{ uv }}</li>
                     <li>Air Quality:        </li>
                 </ul>
             </div>
         </div>
+        <script>
+            var form_e = document.getElementById("form");
+            var weather_data = document.getElementById("weather");
+            weather_data.classList.add("hide");
+            form_e.addEventListener(onsubmit, () => {
+                weather_data.classList.remove("hide");
+                weather_data.classList.add("loading");
+            })
+        </script>
     </body>
 </html>

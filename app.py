@@ -11,7 +11,7 @@ def render_error(text):
 
 @app.route('/')
 def homepage():
-    return render_template('index.html', l_or_h='hide')
+    return render_template('index.html')
 
 @app.route('/weather', methods=['POST'])
 def get_weather():
@@ -38,7 +38,7 @@ def get_weather():
             feel_like = data["main"]["feels_like"]
             humidity = data["main"]["humidity"]
             pressure = data["main"]["pressure"]
-            wind_speed = data["main"]["wind"]["speed"]
+            wind_speed = data["main"]["wind"]["speed"] * (0.278)
             visibility = data["visibility"]
             city = data["name"]
         else:
