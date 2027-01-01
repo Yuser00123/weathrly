@@ -121,3 +121,11 @@ input{
     align-items: center;
     justify-content: center;
 }
+
+.weather-info{
+    width: 80%;
+    height: auto;
+    padding: 10px;
+    margin: 8px;
+    background-color: 
+}
