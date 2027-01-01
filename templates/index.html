@@ -36,7 +36,7 @@
             var form_e = document.getElementById("form");
             var weather_data = document.getElementById("weather");
             weather_data.classList.add("hide");
-            form_e.addEventListener(onsubmit, () => {
+            form_e.addEventListener(submit, () => {
                 weather_data.classList.remove("hide");
                 weather_data.classList.add("loading");
             })
