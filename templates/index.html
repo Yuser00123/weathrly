@@ -13,9 +13,10 @@
                 <input type="text" name="city" placeholder="Enter city">
                 <button type="submit">SUBMIT</button>
             </form>
-            <div class="" id="weather">
+            <div class="loading" id="loader" hidden>
                 Loading...
-                <div class="spinner"></div>
+                <div class="spinner">
+                </div>
             </div>
             <div class="weather-info">
                 <ul>
@@ -34,12 +35,10 @@
         </div>
         <script>
             var form_e = document.getElementById("form");
-            var weather_data = document.getElementById("weather");
-            weather_data.classList.add("hide");
+            var loader = document.getElementById("loader");
             form_e.addEventListener(submit, () => {
-                weather_data.classList.remove("hide");
-                weather_data.classList.add("loading");
-            })
+                loader.hidden = false;
+            });
         </script>
     </body>
 </html>

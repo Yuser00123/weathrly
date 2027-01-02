@@ -93,16 +93,22 @@ input{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin: 5px;
+    gap: 5px;
 }
 
 .spinner{
     width: 60px;
     height: 60px;
     border: 6px solid grey;
-    border-left: 0px transparent;
-    border-right: 0px transparent; 
-    border-radius: 25px;
+    border-left-color: transparent;
+    border-right-color: transparent; 
+    border-radius: 30px;
     animation: spin 3.5s ease infinite forwards;
+}
+
+.loading[hidden]{
+    display: none
 }
 
 @keyframes spin{
