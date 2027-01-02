@@ -57,6 +57,7 @@ button{
     border: 3px solid black;
     border-radius: 4px;
     font-size: 20px;
+    animation: updown 2s ease-in-out infinite alternate;
 }
 
 form{
@@ -134,4 +135,26 @@ input{
     padding: 10px;
     margin: 8px;
     background-color: yellow;
+}
+
+img{
+    width: 70%;
+    height: auto;
+    margin: 5px;
+    border: 1.5px solid black;
+    border-radius: 5px;
+}
+
+@keyframes click-btn{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(0.94)
+    }
+}
+
+button:active{
+    background: #d3d3d3;
+    animation: click-btn 0.2s linear;
 }
