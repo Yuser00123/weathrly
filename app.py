@@ -56,6 +56,7 @@ def get_weather():
             uv_index = "Not available"
     except Exception as e:
         return render_error(f"Error occurred: {str(e)}")
+    return render_template('index.html', temp=temperature, feels_like=feel_like, desc=description, humidity=humidity, pressure=pressure, wind_speed=wind_speed, visibility=visibility, uv=uv_index)
     
 
 if __name__ == '__main__':
